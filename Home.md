@@ -39,14 +39,6 @@ Roadmap: for December 2018
 
 
 
-
-
-
-
-
-
-
-
 [root@localhost SSGS]# pwd
 /test/SSGS
 
@@ -72,7 +64,7 @@ gpuprov.sh        provision.sh     sum                   try.sh
 [root@localhost logs]# ls
 0123456789  lshw.log         sample_output  ZM154S018395
 123456789   lspci.log        sum.log        ZM154S018395.rar
-backup log  S174959X8811358  -ysinfo.log    ZM166S002508
+backup log  S174959X8811358  ZM166S002508
 
 
 # where all firmware, and configuration (expected value) for provisioning servers
@@ -102,7 +94,7 @@ ipmitool          sdparm       SuperDiag_1.0.2_20170817
 ipmitool_1.8.18   sg_scan      x5m
 
 
-# where all script from rack team
+# where all stress test scripts
 /test/
 bak           local.txt  mprime.sh  PXE080618  SSGS        startup.sh_bak_RACK
 cpustress.sh  mprime     prime.txt  runfio.sh  startup.sh  stressapp.sh
